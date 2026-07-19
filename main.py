@@ -8,7 +8,7 @@ import time
 
 # --- CONFIGURATION DE VOS PARAMÈTRES ---
 EMAIL_BOT = "youssoufdiarassouba51@gmail.com"
-PASSWORD_APP = "pyhh cfyx anje ytgn"
+PASSWORD_APP = "ownx iulf elxl tutx"
 
 def extraire_donnies_commande(corps_texte):
     donnees = {}
